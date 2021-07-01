@@ -21,7 +21,7 @@ export PACKAGENAME="suitesparse_graphblas"
 export NAME="suitesparse-graphblas"
 export VERSION="5.1.2.0"
 export GBVERSION="5.1.2"
-export NPVERSION="1.17.0"
+export NPVERSION="1.17.5"
 
 cd /home
 curl -L https://github.com/DrTimothyAldenDavis/GraphBLAS/archive/v${GBVERSION}.tar.gz > GraphBLAS-${GBVERSION}.tar.gz
