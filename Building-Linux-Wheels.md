@@ -19,8 +19,8 @@ export ORG="GraphBLAS"
 export GITHUBNAME="python-suitesparse-graphblas"
 export PACKAGENAME="suitesparse_graphblas"
 export NAME="suitesparse-graphblas"
-export VERSION="5.1.2.0"
-export GBVERSION="5.1.2"
+export VERSION="5.1.3.0"
+export GBVERSION="5.1.3"
 export NPVERSION="1.17.5"
 
 cd /home
